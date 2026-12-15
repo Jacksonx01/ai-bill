@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: pip install -e .
+      - name: Test
+        run: python -m unittest discover -s tests -v
+      - name: Smoke test the CLI on the example ledger
+        run: |
+          ai-bill --file examples/ledger.json report --month 2026-12 --base USD --rate KRW=0.00072 --today 2026-12-15
+          ai-bill --file examples/ledger.json list
