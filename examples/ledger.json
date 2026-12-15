@@ -1,0 +1,55 @@
+{
+  "subscriptions": [
+    {
+      "currency": "USD",
+      "cycle": "monthly",
+      "name": "ChatGPT Plus",
+      "price": "20",
+      "renews": "2027-01-15"
+    },
+    {
+      "currency": "USD",
+      "cycle": "yearly",
+      "name": "Example Yearly Pro",
+      "price": "240",
+      "renews": "2027-06-01"
+    },
+    {
+      "currency": "KRW",
+      "cycle": "monthly",
+      "name": "Seoul AI Plan",
+      "price": "29000",
+      "renews": "2026-12-28"
+    }
+  ],
+  "usage": [
+    {
+      "amount": "3.42",
+      "currency": "USD",
+      "date": "2026-12-01",
+      "name": "OpenAI API",
+      "note": "embeddings"
+    },
+    {
+      "amount": "5.10",
+      "currency": "USD",
+      "date": "2026-12-09",
+      "name": "OpenAI API",
+      "note": "chat completions"
+    },
+    {
+      "amount": "10",
+      "currency": "USD",
+      "date": "2026-12-03",
+      "name": "Cursor prepaid",
+      "note": "top-up"
+    },
+    {
+      "amount": "7.77",
+      "currency": "USD",
+      "date": "2026-11-20",
+      "name": "OpenAI API",
+      "note": "previous month, excluded from December report"
+    }
+  ]
+}
